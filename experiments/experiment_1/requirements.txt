@@ -8,4 +8,4 @@ tensorflow-gpu
 jupyterlab
 jupyter
 ipywidgets
-bokeh==0.13.0
+bokeh==3.8.2
